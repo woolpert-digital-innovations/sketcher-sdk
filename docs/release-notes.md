@@ -1,5 +1,17 @@
 # Release Notes
 
+## 3.3.0 (2026-12-22)
+
+### ✨ Features
+
+* [Support Config v2.3](config/release-notes.md#22-2026-12-22)
+* **#434:** add allowSaveWithoutSketchChanges config flag feature 
+
+
+### 🐞 Fixes
+
+* **#5514:** Adjust toolbars options to spill in specified order and correct breakpoint logic
+
 ## 3.2.0 (2026-12-18)
 
 ### ✨ Features
