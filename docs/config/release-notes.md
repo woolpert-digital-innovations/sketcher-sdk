@@ -1,5 +1,14 @@
 # Release Notes
 
+## 2.3 (2026-12-22)
+
+Markup
+```js
+capabilities.allowSaveWithoutSketchChanges: {
+  flag: `enabled`
+}
+```
+
 ## 2.2 (2026-12-18)
 
 ### Feature: Sketch Markup
